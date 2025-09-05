@@ -24,6 +24,53 @@ export const PlayIcon: React.FC<React.SVGProps<SVGSVGElement>> = (props) => (
 );
 
 /**
+ * Pause icon.
+ */
+export const PauseIcon: React.FC<React.SVGProps<SVGSVGElement>> = (props) => (
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 24 24"
+    fill="currentColor"
+    {...props}>
+    <path
+      fillRule="evenodd"
+      d="M6.75 5.25a.75.75 0 0 1 .75.75v12a.75.75 0 0 1-1.5 0V6a.75.75 0 0 1 .75-.75Zm9 0a.75.75 0 0 1 .75.75v12a.75.75 0 0 1-1.5 0V6a.75.75 0 0 1 .75-.75Z"
+      clipRule="evenodd"
+    />
+  </svg>
+);
+
+/**
+ * Speaker wave icon.
+ */
+export const SpeakerWaveIcon: React.FC<React.SVGProps<SVGSVGElement>> = (
+  props,
+) => (
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 24 24"
+    fill="currentColor"
+    {...props}>
+    <path d="M13.5 4.06c0-1.336-1.616-2.005-2.56-1.06l-4.5 4.5H4.508c-1.141 0-2.318.664-2.66 1.905A9.76 9.76 0 0 0 1.5 12c0 .898.121 1.768.35 2.595.341 1.24 1.518 1.905 2.659 1.905h1.93l4.5 4.5c.945.945 2.56.276 2.56-1.06V4.06ZM18.584 5.106a.75.75 0 0 1 1.06 0c3.808 3.807 3.808 9.98 0 13.788a.75.75 0 0 1-1.06-1.06 8.25 8.25 0 0 0 0-11.668.75.75 0 0 1 0-1.06Zm-2.122 2.12a.75.75 0 0 1 1.06 0c2.27 2.27 2.27 5.959 0 8.228a.75.75 0 1 1-1.06-1.06 4.75 4.75 0 0 0 0-6.108a.75.75 0 0 1 0-1.06Z" />
+  </svg>
+);
+
+/**
+ * Speaker x mark icon.
+ */
+export const SpeakerXMarkIcon: React.FC<React.SVGProps<SVGSVGElement>> = (
+  props,
+) => (
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 24 24"
+    fill="currentColor"
+    {...props}>
+    <path d="M13.5 4.06c0-1.336-1.616-2.005-2.56-1.06l-4.5 4.5H4.508c-1.141 0-2.318.664-2.66 1.905A9.76 9.76 0 0 0 1.5 12c0 .898.121 1.768.35 2.595.341 1.24 1.518 1.905 2.659 1.905h1.93l4.5 4.5c.945.945 2.56.276 2.56-1.06V4.06ZM18.28 15.28a.75.75 0 0 0 1.06-1.06l-2.12-2.122 2.12-2.12a.75.75 0 0 0-1.06-1.06l-2.122 2.12-2.12-2.12a.75.75 0 0 0-1.06 1.06l2.12 2.122-2.12 2.12a.75.75 0 1 0 1.06 1.06l2.122-2.12 2.12 2.12Z" />
+  </svg>
+);
+
+/**
  * Video camera icon.
  */
 export const VideoCameraIcon: React.FC<React.SVGProps<SVGSVGElement>> = (
