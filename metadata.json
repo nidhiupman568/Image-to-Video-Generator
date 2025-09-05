@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Image to Video Generator",
+  "description": "Bring an image to life by providing a text prompt to generate a video.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "prompt": ""
+}
